@@ -375,7 +375,7 @@ function Detalhe({ d, agora, aoAtualizar, aoFechar }) {
         >
           <textarea
             rows={2}
-            placeholder="Registrar observação (ex.: viatura 12 a caminho, previsão 8 min)"
+            placeholder="Observação interna da equipe (não aparece para a vítima)"
             value={obs}
             onChange={(e) => setObs(e.target.value)}
           />
