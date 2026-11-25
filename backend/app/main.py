@@ -40,6 +40,10 @@ app = FastAPI(
     title="Calculadora SOS",
     description="API de acionamento silencioso de SOS e central de atendimento.",
     version="2.0.0",
+    # Sob /api para funcionar também na Vercel (o resto do site é do front-end).
+    docs_url="/api/docs",
+    redoc_url=None,
+    openapi_url="/api/openapi.json",
 )
 
 app.add_middleware(

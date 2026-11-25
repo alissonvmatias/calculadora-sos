@@ -73,7 +73,7 @@ frontend/src/central/   painel da central, mapa, alarme
 vercel.json             configuração de deploy
 ```
 
-### Principais rotas da API (documentação interativa em `/docs`)
+### Principais rotas da API (documentação interativa em `/api/docs`)
 
 | Método | Rota | Uso |
 |---|---|---|
